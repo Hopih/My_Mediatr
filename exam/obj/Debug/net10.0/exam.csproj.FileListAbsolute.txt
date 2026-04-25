@@ -1,0 +1,15 @@
+C:\Users\Amir\RiderProjects\exam\exam\bin\Debug\net10.0\exam.exe
+C:\Users\Amir\RiderProjects\exam\exam\bin\Debug\net10.0\exam.deps.json
+C:\Users\Amir\RiderProjects\exam\exam\bin\Debug\net10.0\exam.runtimeconfig.json
+C:\Users\Amir\RiderProjects\exam\exam\bin\Debug\net10.0\exam.dll
+C:\Users\Amir\RiderProjects\exam\exam\bin\Debug\net10.0\exam.pdb
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\exam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\exam.AssemblyInfoInputs.cache
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\exam.AssemblyInfo.cs
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\exam.csproj.CoreCompileInputs.cache
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\exam.dll
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\refint\exam.dll
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\exam.pdb
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\exam.genruntimeconfig.cache
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\ref\exam.dll
+C:\Users\Amir\RiderProjects\exam\exam\obj\Debug\net10.0\exam.sourcelink.json
